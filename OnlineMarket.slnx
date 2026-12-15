@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OnlineMarket.API/OnlineMarket.API.csproj" />
+    <Project Path="src/OnlineMarket.Application/OnlineMarket.Application.csproj" />
+    <Project Path="src/OnlineMarket.Domain/OnlineMarket.Domain.csproj" />
+    <Project Path="src/OnlineMarket.Infrastructure/OnlineMarket.Infrastructure.csproj" />
+  </Folder>
+</Solution>
